@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+### Changed
+- Connector icon now matches the other kwtSMS apps: orange "kwt" and blue "SMS" on light grey (brand color #F5F5F5). Connector version 1.1.
+
 ### Fixed
 - 2026-11-16 15:12 +03: Sign-in now works. The connection asks for the API username and password (Basic authentication) and a small script puts them into each request, as the kwtSMS API expects. The earlier connection settings never reached the API (every action returned ERR003 in Power Automate).
 - 2026-11-16 15:12 +03: Test mode is sent as "1", the value the API accepts.

@@ -3,7 +3,7 @@
   "info": {
     "title": "kwtSMS",
     "description": "Send single or bulk SMS messages worldwide through the kwtSMS gateway. Check your credit balance, list approved sender IDs, validate phone numbers, and verify country coverage.",
-    "version": "1.0",
+    "version": "1.1",
     "contact": {
       "name": "kwtSMS Support",
       "url": "https://www.kwtsms.com/support.html",
